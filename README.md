@@ -103,8 +103,6 @@ The capability is deliberately modular. Computer use can sit alongside the Conte
 </ul>
   </details>
 <details open>
-<summary><h3>📣 The Live Workshop Session Cohort 2 Takeaways</h3></summary>
-<img src="media/april2026_workshop.png" alt="April 2026 Workshop was a productive move forward" width="340" style="float: left; margin: 0 18px 12px 0;"/>
 
 ✅ The Levels of Efficient Context · ✅ Dual RAG · ✅ Agent Orchestration · ✅ Compliance & Risk
 
@@ -147,34 +145,34 @@ Join the engineering discussion here: [**Link to GitHub Discussion**](https://gi
 
 | Chapters | Colab | Kaggle |  Studio Lab |
 | :-------- | :-------- | :------- | :-------- |
-| **Chapter 1: From Prompts to Context: Building the Semantic Blueprint** | | | |
+| **Module 1: Moving From Prompts to Context** | | | |
 | <ul><li>SLR.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/SLR.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/SLR.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/SLR.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>Use_Case.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/Use_Case.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/Use_Case.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter01/Use_Case.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 2: Building a Multi-Agent System with MCP** | | | |
+| **Module 2: MCP and Multi-Agent Systems** | | | |
 | <ul><li>MAS_MCP.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> |<a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>MAS_MCP_control.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP_control.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP_control.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter02/MAS_MCP_control.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 3: Building the Context-Aware Multi-Agent System** | | | |
+| **Module 3: Context-Aware Multi-Agent System** | | | |
 | <ul><li>RAG_Pipeline.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/RAG_Pipeline.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/RAG_Pipeline.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/RAG_Pipeline.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>Context_Aware_MAS.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/Context_Aware_MAS.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/Context_Aware_MAS.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter03/Context_Aware_MAS.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 4: Assembling the Context Engine** | | | |
+| **Module 4: The Context Engine** | | | |
 | <ul><li>Context_Engine.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter04/Context_Engine.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter04/Context_Engine.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter04/Context_Engine.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 5: Hardening the Context Engine** | | | |
+| **Module 5: Context Engine Hardening** | | | |
 | <ul><li>Context_Engine_MAS_MCP.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_MAS_MCP.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_MAS_MCP.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_MAS_MCP.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>Context_Engine_Pre_Production.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_Pre_Production.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_Pre_Production.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter05/Context_Engine_Pre_Production.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 6: Building the Summarizer Agent for Context Reduction** | | | |
+| **Module 6: A Summarizer Agent for Context Reduction** | | | |
 | <ul><li>Context_Engine_Content_Reduction.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter06/Context_Engine_Content_Reduction.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter06/Context_Engine_Content_Reduction.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter06/Context_Engine_Content_Reduction.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 7: High-Fidelity RAG and Defense: The NASA-Inspired Research Assistant** | | | |
+| **Module 7: RAG and an Industrial Research Assistant** | | | |
 Domain‑agnostic Universal Context Engine architectures are powered by environment‑ingestion agents illustrated in `High_Fidelity_Data_Ingestion.ipynb`that dynamically construct the operational context for complex, cross‑domain agentic systems.
 | <ul><li>High_Fidelity_Data_Ingestion.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/High_Fidelity_Data_Ingestion.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/High_Fidelity_Data_Ingestion.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/High_Fidelity_Data_Ingestion.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 Domain‑agnostic Universal Context Engine architectures are also driven by MAS‑RAG‑Context Engines, illustrated in `NASA_Research_Assistant_and_Retrocompatibility.ipynb`, which combine high‑fidelity retrieval, defense, and multi‑agent reasoning into a unified operational environment.
 | <ul><li>NASA_Research_Assistant_and_Retrocompatibility.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/NASA_Research_Assistant_and_Retrocompatibility.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/NASA_Research_Assistant_and_Retrocompatibility.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter07/NASA_Research_Assistant_and_Retrocompatibility.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 8: Architecting for Reality: Moderation, Latency, and Policy-Driven AI** | | | |
+| **Module 8: Architecture for the Real World** | | | |
 | <ul><li>Data_Ingestion.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Data_Ingestion.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Data_Ingestion.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Data_Ingestion.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>Legal_assistant_Explorer.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Legal_assistant_Explorer.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Legal_assistant_Explorer.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter08/Legal_assistant_Explorer.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 9: Architecting for Brand and Agility: The Strategic Marketing Engine** | | | | |
+| **Module 9: A Strategic Marketing Engine** | | | | |
 | <ul><li>Data_Ingestion_Marketing.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Data_Ingestion_Marketing.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Data_Ingestion_Marketing.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Data_Ingestion_Marketing.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 | <ul><li>Marketing_Assistant.ipynb</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Marketing_Assistant.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Marketing_Assistant.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter09/Marketing_Assistant.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
-| **Chapter 10: The Blueprint for Production-Ready AI** | | | |
+| **Module 10: Production-Ready AI** | | | |
 The Universal Context Engine provides full **architectural sovereignty** through *glass‑box reasoning*, *verifiable multi‑agent traces*, and complete *control over memory*, *dual RAG*, *moderation*, and *orchestration*. Its **domain‑agnostic core** can be deployed in restricted, *mission‑critical*, *strategic environments* where transparency, auditability, and **sovereignty are mandatory**.
 The `Universal_Context_Engine.ipynb` version runs a list of explicit scenarios for batch processing.
 | <ul><li>🐬Universal_Context_Engine.ipynb - March 14, 2026 update of the January 24, 2026 Release: **OpenAI gpt-5.4**</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
@@ -182,14 +180,14 @@ The `Universal_Context_Engine_UI.ipynb`provides an IPython interface for interac
 | <ul><li>🐬Universal_Context_Engine_Gradio_UI.ipynb - **June 3, 2026 Release**</li></ul> | <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine_Gradio_UI.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a><br> | <a href="https://www.kaggle.com/kernels/welcome?src=https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine_Gradio_UI.ipynb"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a><br> | <a href="https://studiolab.sagemaker.aws/import/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/Chapter10/Universal_Context_Engine_Gradio_UI.ipynb"><img src="https://raw.githubusercontent.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/main/images/studio_lab.png" alt="Open In Studio Lab" height="150"></a><br> |
 The `Universal_Context_Engine_Gradio_UI.ipynb` can serve as an alternative to the IPython widget interface, providing a full **Gradio web application** that generates a live public URL directly from Colab. The same Glass Box engine runs unchanged underneath — only the presentation layer is new. The app can also be exported as `app.py` and deployed permanently to **Hugging Face Spaces** or any container host, making it the recommended interface for demos, workshops, and stakeholder presentations.
 
-![Context Engineering Production Blueprint](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/raw/main/Chapter10/context_engineering_blueprint.svg)
+![Context Engineering Production Blueprint](https://github.com/keshavaspanda/Context-Engineering-Course/raw/main/Chapter10/context_engineering_blueprint.svg)
 </details>
 
 ## 🗺️ One Architecture, Three Editions
 
 Everything below — LangChain, Sovereign, NIM Nemotron — is the same engine: the same planner, the same two governance gates, the same dual-RAG namespaces, the same domain-agnostic registry. What changes across the three sections is only which model answers the calls and which framework carries the plumbing.
 
-![Universal Context Engine Architecture](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/raw/main/media/universal_context_engine_architecture.png)
+![Universal Context Engine Architecture](https://github.com/keshavaspanda/Context-Engineering-Course/raw/main/media/universal_context_engine_architecture.png)
 
 | | swap the **model** | swap the **substrate** |
 |---|---|---|
@@ -207,7 +205,7 @@ This folder is the repository's framework pole. sovereign_ai/ is the other: zero
 
 *The architecture is the product. The framework is a deployment choice.*
 
-[Read the LangChain guide](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/langchain/README.md)
+[Read the LangChain guide](https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/langchain/README.md)
 
 <ul>
   <li>
@@ -227,7 +225,7 @@ By leveraging high‑reasoning open‑source models like **DeepSeek‑R1**, you 
 🔍**Transparency**: Provides **100% Glass‑Box observability** using local reasoning traces (`</think>` blocks).<br>
 🛠️**Independence**: Fully disconnected execution with **no vendor lock‑in** and **no unpredictable API costs**.   
 
-[Read the DeepSeek-R1 Sovereign AI Guide and the Hardware benchmark notebook](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/sovereign_ai/README.md)
+[Read the DeepSeek-R1 Sovereign AI Guide and the Hardware benchmark notebook](https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/sovereign_ai/README.md)
 
 <ul>
   <li>
@@ -247,12 +245,12 @@ Nemotron is a hybrid: most of its self-attention layers are replaced by Mamba-2 
 
 The DAG mirrors that optimization one level up: where Mamba drops the quadratic all-to-all of attention and mixture-of-experts activates only the parameters a token needs, the planner drops the unnecessary edges of a linear chain and the Foreman runs only the nodes whose dependencies are actually met — sparsity and parallelism in the orchestration, matching sparsity and parallelism in the silicon.
 
-[How this works](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/nim/README.md)
+[How this works](https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/nim/README.md)
 
 <ul>
   <li>
    <strong>🐬Launch the NIM NEMOTRON version of the Universal Context Engine</strong> in Google Colab
-    <a href="https://colab.research.google.com/github/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/nim/Universal_DAG_Engine_NIM.ipynb">
+    <a href="https://colab.research.google.com/github/keshavaspanda/Context-Engineering-for-Course/blob/main/nim/Universal_DAG_Engine_NIM.ipynb">
       <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
     </a>
   </li>
@@ -260,7 +258,7 @@ The DAG mirrors that optimization one level up: where Mamba drops the quadratic 
 
 🐳☁️ **Docker + Railway Deployment:** The NIM Nemotron engine is also packaged as a deployable FastAPI service — build it with Docker, ship it to Railway, and verify it live via Swagger. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="18"/> <img src="https://railway.app/brand/logo-light.svg" width="18"/>
 
-[See the full Docker & Railway deployment guide](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/nemotron_docker_railway/README.md)
+[See the full Docker & Railway deployment guide](https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/nemotron_docker_railway/README.md)
 
 ☸️ *Also deployed and verified on Kubernetes with the same Docker container image that runs with concurrent requests* <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="18"/>
 
@@ -288,7 +286,7 @@ What this edition adds to the Chapter 6-8 lineage: a **DAG** in place of `$$STEP
 
 The README carries a **full captured transcript** of a `PLAN:` run — Gate 1, the emitted DAG, all six Gate 2 checks with their verdicts, and the trace — plus the input, expected output, and *what failure looks like* for all nine control decks. The trade-offs are documented honestly, including the one that matters: with no code, Gate 2 is a protocol a model follows rather than a function that must run.
 
-[Read the Claude Projects guide](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/claude_projects/README.md)
+[Read the Claude Projects guide](https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/claude_projects/README.md)
 
 <ul>
   <li>
@@ -299,11 +297,11 @@ The README carries a **full captured transcript** of a `PLAN:` run — Gate 1, t
   </li>
   <li>
    <strong>📋 Build it in 15 minutes</strong> — no terminal, no install, no keys:
-    <a href="https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/claude_projects/00_BUILD_GUIDE.md">00_BUILD_GUIDE.md</a>
+    <a href="https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/claude_projects/00_BUILD_GUIDE.md">00_BUILD_GUIDE.md</a>
   </li>
   <li>
    <strong>🎛️ Nine ready-to-run control decks</strong> — including the anti-hallucination test and the Chapter 7 injection fixture:
-    <a href="https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems/blob/main/claude_projects/40_CONTROL_DECK.md">40_CONTROL_DECK.md</a>
+    <a href="https://github.com/keshavaspanda/Context-Engineering-Course/blob/main/claude_projects/40_CONTROL_DECK.md">40_CONTROL_DECK.md</a>
   </li>
 </ul>
 
