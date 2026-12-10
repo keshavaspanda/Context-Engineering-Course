@@ -9,13 +9,6 @@ Move beyond prompting to build a Context Engine in a transparent architecture of
 [**🎞️▶️**](https://denis2054.github.io/Context-Engineering-for-Multi-Agent-Systems/media/player.html) **In 21st‑century Agentic AI, Natural‑Language‑Programmed LLMs are the execution agents, and the domain‑agnostic dual‑RAG MAS is the environment they operate in.**
 This repository provides a production-ready blueprint for the Agentic Era, allowing you to replace rigid, hard-coded workflows with a dynamic, **transparent**, **observable**, and **sovereign** **Context Engine**. By building universal, domain-agnostic Multi-Agent Systems through high-level semantic orchestration, you can save thousands of lines of code while maintaining 100% observability.
 
-<br clear="left"/>
-<p align="center">Copyright 2025-2026, Denis Rothman. <strong>Last updated: September 17, 2026</strong></p>
-
-<p align="center">See the <a href="./CHANGELOG.md">Changelog</a> for updates, fixes, and upgrades(past, present, coming).</p>
-<p align="center"><strong>Status: Stable.</strong> Feature-complete tested.</p>
-
-
 ## 2026 Upgrade Highlights
 
 **The GPT-6 Astra Computer Use Capability:** The Context Engine now extends from reasoning over context to **perceiving and acting within interactive environments** through GPT-6 Astra computer use: 🖥️ `gpt-6-astra/README.md`
